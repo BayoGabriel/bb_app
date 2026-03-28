@@ -1,0 +1,28 @@
+import Svg, { Path } from 'react-native-svg';
+
+export const Email_Verification_Icon = () => (
+  <Svg
+    width="100%"
+    height="100%"
+    viewBox="0 0 18 18"
+    fill="none"
+    // xmlns="http://www.w3.org/2000/svg"
+  >
+    <Path
+      d="M16.5 9.735V11.625C16.5 14.25 15 15.375 12.75 15.375H5.25C3 15.375 1.5 14.25 1.5 11.625V6.375C1.5 3.75 3 2.625 5.25 2.625H12.75C15 2.625 16.5 3.75 16.5 6.375"
+      stroke="#0357EE"
+      stroke-width="1.5"
+      stroke-miterlimit="10"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <Path
+      d="M12.75 6.75L10.4025 8.625C9.63 9.24 8.3625 9.24 7.59 8.625L5.25 6.75"
+      stroke="#0357EE"
+      stroke-width="1.5"
+      stroke-miterlimit="10"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </Svg>
+);

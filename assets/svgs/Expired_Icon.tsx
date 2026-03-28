@@ -1,0 +1,16 @@
+import React from 'react';
+import Svg, { Path } from 'react-native-svg';
+
+const Expired_Icon = () => (
+  <Svg width="100%" height="100%" viewBox="0 0 24 24" fill="none">
+    <Path
+      d="M15.2391 2H8.75906C4.99906 2 4.70906 5.38 6.73906 7.22L17.2591 16.78C19.2891 18.62 18.9991 22 15.2391 22H8.75906C4.99906 22 4.70906 18.62 6.73906 16.78L17.2591 7.22C19.2891 5.38 18.9991 2 15.2391 2Z"
+      stroke="#344054"
+      strokeWidth={1.5}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+  </Svg>
+);
+
+export default Expired_Icon;
